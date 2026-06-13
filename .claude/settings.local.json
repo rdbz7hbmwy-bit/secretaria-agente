@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/flavi/OneDrive/Desktop/SECRETÁRIA [scripts]/CURSO-SECRETARIA/nivel-1-fundamentos/modulo-04-scripts-essenciais/**)",
+      "Read(//c/Users/flavi/OneDrive/Desktop/SECRETÁRIA [scripts]/CURSO-SECRETARIA/nivel-2-conversao/modulo-07-objecoes/**)",
+      "Read(//c/Users/flavi/OneDrive/Desktop/SECRETÁRIA [scripts]/CURSO-SECRETARIA/nivel-2-conversao/modulo-06-preco-e-valor/**)",
+      "Read(//c/Users/flavi/OneDrive/Desktop/SECRETÁRIA [scripts]/CURSO-SECRETARIA/nivel-2-conversao/modulo-08-scripts-avancados/**)",
+      "Read(//c/Users/flavi/OneDrive/Desktop/SECRETÁRIA [scripts]/CURSO-SECRETARIA/nivel-3-gestao/modulo-11-fidelizacao/**)",
+      "Bash(Get-Content \"C:\\\\Users\\\\flavi\\\\OneDrive\\\\Desktop\\\\SECRETÁRIA [scripts]\\\\CURSO-SECRETARIA\\\\nivel-1-fundamentos\\\\modulo-04-scripts-essenciais\\\\conteudo.md\")",
+      "Bash(Select-Object -First 60)",
+      "Skill(code-review)",
+      "Skill(code-review:*)",
+      "PowerShell($env:PATH = $env:PATH + \";C:\\\\Program Files\\\\GitHub CLI\"; gh auth status 2>&1)"
+    ]
+  }
+}

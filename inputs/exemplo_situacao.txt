@@ -1,0 +1,13 @@
+EXEMPLO DE SITUAÇÃO PARA TESTE
+
+Modo: geração
+Canal: WhatsApp
+Especialidade: dermatologia
+Perfil do paciente: mulher, 35 anos, plano de saúde Bradesco
+
+Situação:
+A paciente mandou mensagem perguntando se o Dr. atende pelo plano Bradesco
+para consulta de rotina de pele. A secretária respondeu apenas "não, só particular".
+A paciente não respondeu mais. O valor da consulta é R$ 280.
+
+Objetivo: gerar script de recuperação desta conversa.
